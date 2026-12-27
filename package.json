@@ -1,0 +1,17 @@
+{
+  "name": "cpu-for-kids",
+  "version": "2.0.0",
+  "description": "Build a computer from first principles, starting with one switch. A free, offline, single-file course.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:gregkawere/cpu-for-kids",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {}
+}
